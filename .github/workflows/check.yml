@@ -1,0 +1,19 @@
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: bash -n install.sh
+      - name: Install to a clean home and build the starter
+        run: |
+          export HOME="$RUNNER_TEMP/home" && mkdir -p "$HOME"
+          bash install.sh all
+          bash "$HOME/.agents/skills/immersive-web/scripts/new_site.sh" "$RUNNER_TEMP/site"
+          test -f "$RUNNER_TEMP/site/dist/index.html"

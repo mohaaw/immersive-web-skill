@@ -1,0 +1,36 @@
+name: Something is broken
+description: Install problems, failed checks or scenes that look wrong
+labels: [bug]
+body:
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Which tool?
+      options:
+        - OpenCode
+        - Claude Code
+        - Codex
+        - I ran the starter directly
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: qa
+    attributes:
+      label: Output of `node qa.mjs`
+      render: text
+  - type: input
+    id: system
+    attributes:
+      label: System
+      placeholder: Ubuntu 24.04, Node 22, Chrome 143, Intel graphics
+  - type: textarea
+    id: images
+    attributes:
+      label: Screenshots
+      description: For visual problems, drop in qa/desktop.jpg or qa/mobile.jpg and name the scene.

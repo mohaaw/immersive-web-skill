@@ -1,0 +1,12 @@
+{
+  "name": "immersive-web-skill",
+  "interface": { "displayName": "Immersive Web" },
+  "plugins": [
+    {
+      "name": "immersive-web",
+      "source": { "source": "local", "path": "./plugins/immersive-web" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

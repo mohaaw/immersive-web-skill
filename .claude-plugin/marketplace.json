@@ -1,0 +1,12 @@
+{
+  "name": "immersive-web-skill",
+  "description": "Scroll-driven 3D landing pages",
+  "owner": { "name": "mohaaw", "url": "https://github.com/mohaaw" },
+  "plugins": [
+    {
+      "name": "immersive-web",
+      "source": "./plugins/immersive-web",
+      "description": "Build cinematic, scroll-driven 3D landing pages with a tested Three.js starter and an automatic visual check."
+    }
+  ]
+}

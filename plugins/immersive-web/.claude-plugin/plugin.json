@@ -1,0 +1,8 @@
+{
+  "name": "immersive-web",
+  "version": "1.0.0",
+  "description": "Build cinematic, scroll-driven 3D landing pages with a tested Three.js starter and an automatic visual check.",
+  "author": { "name": "mohaaw", "url": "https://github.com/mohaaw" },
+  "repository": "https://github.com/mohaaw/immersive-web-skill",
+  "license": "MIT"
+}

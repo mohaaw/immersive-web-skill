@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "immersive-web",
+  "version": "1.0.0",
+  "description": "Build cinematic, scroll-driven 3D landing pages with a tested Three.js starter and an automatic visual check."
+}

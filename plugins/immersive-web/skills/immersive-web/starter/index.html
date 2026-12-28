@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Corvid 50 mm f/1.2, a lens you can open</title>
+  <meta name="description" content="A fully mechanical 50 mm lens. Eleven assemblies, eight screws, no glue.">
+  <meta name="theme-color" content="#f7785c">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <header class="bar">
+    <a class="brand" href="#top">Corvid</a>
+    <nav aria-label="Main"><a href="#light">Glass</a><a href="#iris">Iris</a><a href="#parts">Parts</a><a href="#specs">Specs</a></nav>
+    <a class="button" href="#end" data-magnetic>Reserve</a>
+  </header>
+
+  <main id="main">
+    <section class="beat hero" data-beat="hero" id="top">
+      <h1 class="wordmark-dom">Corvid</h1>
+      <p class="hero-line" data-lines>A 50 mm lens that opens with one screwdriver.</p>
+      <p class="hero-side">Eight screws hold it together. You are looking at all of them.</p>
+    </section>
+
+    <section class="beat tall" data-beat="light" id="light">
+      <div class="copy low-left">
+        <h2 data-lines>Light bends three times before it reaches you.</h2>
+        <p data-scrub-words>Each element is ground, polished and coated on both sides. The gold you see on the surface is the coating doing its job.</p>
+      </div>
+    </section>
+
+    <section class="beat tall" data-beat="close">
+      <div class="copy right">
+        <h2 data-lines>Then it all closes up.</h2>
+        <p>The helicoid is cut from brass and lapped by hand, so the focus ring turns with the same weight at any temperature.</p>
+      </div>
+    </section>
+
+    <section class="beat tall" data-beat="iris" id="iris">
+      <div class="copy left">
+        <h2 data-lines>Nine blades. Scroll to stop down.</h2>
+        <p>Curved steel leaves keep the opening round from f/1.2 to f/5.6, so points of light stay points of light.</p>
+      </div>
+    </section>
+
+    <section class="beat parts" data-beat="parts" id="parts">
+      <h2 data-lines>Pick a part.</h2>
+      <div class="panel">
+        <p data-part-note aria-live="polite">Every assembly is sold on its own.</p>
+        <div class="picker" data-picker data-empty="Every assembly is sold on its own.">
+          <button type="button" aria-pressed="false" data-part="Front element" data-note="Front element. Coated both sides. $210">Front element</button>
+          <button type="button" aria-pressed="false" data-part="Iris" data-note="Iris. Nine steel blades, brass pins. $95">Iris</button>
+          <button type="button" aria-pressed="false" data-part="Helicoid" data-note="Helicoid. Lapped brass thread. $140">Helicoid</button>
+          <button type="button" aria-pressed="false" data-part="Focus ring" data-note="Focus ring. Engraved, then filled with paint. $60">Focus ring</button>
+          <button type="button" aria-pressed="false" data-part="Bayonet mount" data-note="Bayonet mount. Four systems available. $75">Mount</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="specs" id="specs" data-cover data-wipe>
+      <h2 data-lines>Measured, not rounded up.</h2>
+      <dl>
+        <div><dt>Focal length</dt><dd data-count>50 mm</dd></div>
+        <div><dt>Widest aperture</dt><dd>f/1.2</dd></div>
+        <div><dt>Close focus</dt><dd data-count>0.45 m</dd></div>
+        <div><dt>Weight</dt><dd data-count>412 g</dd></div>
+        <div><dt>Filter thread</dt><dd data-count>58 mm</dd></div>
+        <div><dt>Service life</dt><dd>Yours to decide</dd></div>
+      </dl>
+    </section>
+
+    <section class="beat end" data-beat="end" id="end">
+      <h2 class="visually-hidden">Reserve a Corvid</h2>
+      <p class="end-line">First run ships in spring. $1,480.</p>
+      <a class="button big" href="mailto:hello@example.com" data-magnetic>Reserve yours</a>
+    </section>
+  </main>
+  <footer><span>Corvid Optical</span><span>Concept product. Nothing here is for sale.</span><a href="#top">Back to top</a></footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
